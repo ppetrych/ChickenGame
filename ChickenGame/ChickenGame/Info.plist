@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>&lt;key&gt;NSCameraUsageDescription&lt;/key&gt;
+</key>
+	<string>&lt;string&gt;Мы нуждаемся в доступе к вашей камере для того, чтобы вы могли сделать фотографию для профиля.&lt;/string&gt;
+</string>
+	<key>&lt;key&gt;NSPhotoLibraryUsageDescription&lt;/key&gt;</key>
+	<string>&lt;string&gt;Мы нуждаемся в доступе к вашей фотогалерее для изменения фотографии профиля.&lt;/string&gt;
+</string>
+</dict>
+</plist>
